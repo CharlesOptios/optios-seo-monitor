@@ -1,0 +1,56 @@
+name: Wekelijkse SEO-meting
+
+on:
+  schedule:
+    # Elke zondag om 19:00 UTC = 20:00 Brussel (winteruur) / 21:00 (zomeruur)
+    - cron: '0 19 * * 0'
+  # Handmatig starten via het tabblad Actions > "Run workflow"
+  workflow_dispatch:
+  # Ook meten wanneer de paginalijst of het script verandert
+  push:
+    branches: [main]
+    paths:
+      - 'config/**'
+      - 'scripts/**'
+      - 'package.json'
+      - '.github/workflows/seo-weekly.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-meting
+  cancel-in-progress: false
+
+jobs:
+  meting:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installeer Lighthouse
+        run: npm ci
+
+      - name: Meet de pagina's
+        run: node scripts/run-lighthouse.mjs
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+
+      - name: Bewaar de resultaten
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "Geen nieuwe data."
+            exit 0
+          fi
+          git commit -m "SEO-meting $(TZ=Europe/Brussels date +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push

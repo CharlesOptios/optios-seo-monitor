@@ -1,0 +1,13 @@
+{
+  "name": "optios-seo-monitor",
+  "private": true,
+  "type": "module",
+  "description": "Wekelijkse Lighthouse-meting van optios.net",
+  "scripts": {
+    "meting": "node scripts/run-lighthouse.mjs"
+  },
+  "dependencies": {
+    "chrome-launcher": "^1.1.2",
+    "lighthouse": "^12.8.0"
+  }
+}

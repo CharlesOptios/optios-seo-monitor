@@ -1,0 +1,13 @@
+{
+  "_uitleg": "Pagina's die elke week gemeten worden. Pas deze lijst gerust aan: label = korte naam in het dashboard, url = volledige adres.",
+  "pages": [
+    { "label": "Homepage", "url": "https://www.optios.net/" },
+    { "label": "Prijzen", "url": "https://www.optios.net/prijzen" },
+    { "label": "Demo", "url": "https://www.optios.net/demo" },
+    { "label": "Gratis testen", "url": "https://www.optios.net/gratis-testen" },
+    { "label": "Kapsalon software", "url": "https://www.optios.net/kapsalon-software" },
+    { "label": "Online reserveren", "url": "https://www.optios.net/online-reserveren" },
+    { "label": "Kassasysteem", "url": "https://www.optios.net/kassasysteem" },
+    { "label": "Blog", "url": "https://www.optios.net/blog" }
+  ]
+}
