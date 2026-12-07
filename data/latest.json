@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-03",
-  "week": "2026-W49",
+  "datum": "2026-12-07",
+  "week": "2026-W50",
   "site": "https://www.optios.net",
   "runs_per_meting": 3,
   "gemiddelden": {
@@ -20,22 +20,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/",
       "scores": {
-        "performance": 35,
+        "performance": 33,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        30,
-        35,
-        36
+        33,
+        33,
+        34
       ],
       "metrics": {
-        "lcp_ms": 22706,
-        "fcp_ms": 6124,
-        "tbt_ms": 1167,
+        "lcp_ms": 21760,
+        "fcp_ms": 5794,
+        "tbt_ms": 1558,
         "cls": 0,
-        "speed_index_ms": 6705
+        "speed_index_ms": 6938
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -66,32 +66,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 20200,
-          "weergave": "22,710 ms"
+          "besparing_ms": 19250,
+          "weergave": "21,760 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 6850,
-          "weergave": "Est savings of 1,145 KiB"
-        },
-        {
-          "id": "cache-insight",
-          "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 5150,
-          "weergave": "Est savings of 464 KiB"
+          "besparing_ms": 7050,
+          "weergave": "Est savings of 1,054 KiB"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
           "besparing_ms": 4600,
-          "weergave": "Est savings of 2,300 ms"
+          "weergave": "Est savings of 2,320 ms"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 4200,
-          "weergave": "Est savings of 2,110 ms"
+          "besparing_ms": 4400,
+          "weergave": "Est savings of 2,180 ms"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 3950,
+          "weergave": "Est savings of 464 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -104,22 +104,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/",
       "scores": {
-        "performance": 67,
+        "performance": 70,
         "accessibility": 95,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        67,
-        67,
+        70,
+        70,
         70
       ],
       "metrics": {
-        "lcp_ms": 4999,
-        "fcp_ms": 1735,
-        "tbt_ms": 49,
+        "lcp_ms": 5018,
+        "fcp_ms": 1373,
+        "tbt_ms": 100,
         "cls": 0,
-        "speed_index_ms": 1991
+        "speed_index_ms": 1675
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -151,30 +151,30 @@
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
           "besparing_ms": 3800,
-          "weergave": "5,000 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1700,
-          "weergave": "Est savings of 870 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1700,
-          "weergave": "Est savings of 870 ms"
+          "weergave": "5,020 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
+          "besparing_ms": 1450,
+          "weergave": "Est savings of 1,052 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
           "besparing_ms": 1200,
-          "weergave": "Est savings of 1,066 KiB"
+          "weergave": "Est savings of 590 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 590 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1100,
+          "besparing_ms": 750,
           "weergave": "Est savings of 461 KiB"
         }
       ],
@@ -188,22 +188,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/prijzen",
       "scores": {
-        "performance": 36,
+        "performance": 32,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        34,
-        36,
-        36
+        32,
+        32,
+        34
       ],
       "metrics": {
-        "lcp_ms": 22077,
-        "fcp_ms": 5409,
-        "tbt_ms": 1218,
+        "lcp_ms": 20743,
+        "fcp_ms": 5786,
+        "tbt_ms": 1564,
         "cls": 0,
-        "speed_index_ms": 6278
+        "speed_index_ms": 7791
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -234,32 +234,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 19600,
-          "weergave": "22,080 ms"
+          "besparing_ms": 18250,
+          "weergave": "20,740 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 6150,
-          "weergave": "Est savings of 1,066 KiB"
-        },
-        {
-          "id": "cache-insight",
-          "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 4050,
-          "weergave": "Est savings of 461 KiB"
+          "besparing_ms": 6800,
+          "weergave": "Est savings of 1,031 KiB"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
-          "besparing_ms": 2900,
-          "weergave": "Est savings of 1,470 ms"
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 2,300 ms"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 2600,
-          "weergave": "Est savings of 1,280 ms"
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,160 ms"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 4000,
+          "weergave": "Est savings of 461 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -272,190 +272,190 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/prijzen",
       "scores": {
-        "performance": 67,
+        "performance": 71,
         "accessibility": 95,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        66,
-        67,
+        69,
+        71,
+        71
+      ],
+      "metrics": {
+        "lcp_ms": 4543,
+        "fcp_ms": 1388,
+        "tbt_ms": 72,
+        "cls": 0,
+        "speed_index_ms": 1652
+      },
+      "seo_problemen": [],
+      "toegankelijkheid_problemen": [
+        {
+          "id": "color-contrast",
+          "titel": "Background and foreground colors do not have a sufficient contrast ratio."
+        },
+        {
+          "id": "heading-order",
+          "titel": "Heading elements are not in a sequentially-descending order"
+        }
+      ],
+      "best_practices_problemen": [
+        {
+          "id": "third-party-cookies",
+          "titel": "Uses third-party cookies"
+        },
+        {
+          "id": "errors-in-console",
+          "titel": "Browser errors were logged to the console"
+        },
+        {
+          "id": "inspector-issues",
+          "titel": "Issues were logged in the `Issues` panel in Chrome Devtools"
+        }
+      ],
+      "grootste_snelheidswinsten": [
+        {
+          "id": "largest-contentful-paint-element",
+          "titel": "Largest Contentful Paint element",
+          "besparing_ms": 3350,
+          "weergave": "4,540 ms"
+        },
+        {
+          "id": "unused-javascript",
+          "titel": "Reduce unused JavaScript",
+          "besparing_ms": 1350,
+          "weergave": "Est savings of 1,030 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1100,
+          "weergave": "Est savings of 570 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1100,
+          "weergave": "Est savings of 570 ms"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 800,
+          "weergave": "Est savings of 461 KiB"
+        }
+      ],
+      "mislukte_runs": 0
+    },
+    {
+      "pagina": "Demo",
+      "url": "https://www.optios.net/demo",
+      "apparaat": "mobiel",
+      "ok": true,
+      "lighthouse_versie": "12.8.2",
+      "finale_url": "https://www.optios.net/demo",
+      "scores": {
+        "performance": 33,
+        "accessibility": 95,
+        "best_practices": 75,
+        "seo": 100
+      },
+      "performance_per_run": [
+        32,
+        33,
+        34
+      ],
+      "metrics": {
+        "lcp_ms": 22724,
+        "fcp_ms": 5725,
+        "tbt_ms": 1615,
+        "cls": 0.002,
+        "speed_index_ms": 6243
+      },
+      "seo_problemen": [],
+      "toegankelijkheid_problemen": [
+        {
+          "id": "color-contrast",
+          "titel": "Background and foreground colors do not have a sufficient contrast ratio."
+        },
+        {
+          "id": "heading-order",
+          "titel": "Heading elements are not in a sequentially-descending order"
+        }
+      ],
+      "best_practices_problemen": [
+        {
+          "id": "third-party-cookies",
+          "titel": "Uses third-party cookies"
+        },
+        {
+          "id": "errors-in-console",
+          "titel": "Browser errors were logged to the console"
+        },
+        {
+          "id": "inspector-issues",
+          "titel": "Issues were logged in the `Issues` panel in Chrome Devtools"
+        }
+      ],
+      "grootste_snelheidswinsten": [
+        {
+          "id": "largest-contentful-paint-element",
+          "titel": "Largest Contentful Paint element",
+          "besparing_ms": 20200,
+          "weergave": "22,720 ms"
+        },
+        {
+          "id": "unused-javascript",
+          "titel": "Reduce unused JavaScript",
+          "besparing_ms": 6350,
+          "weergave": "Est savings of 1,055 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 2,300 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,150 ms"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 3950,
+          "weergave": "Est savings of 483 KiB"
+        }
+      ],
+      "mislukte_runs": 0
+    },
+    {
+      "pagina": "Demo",
+      "url": "https://www.optios.net/demo",
+      "apparaat": "desktop",
+      "ok": true,
+      "lighthouse_versie": "12.8.2",
+      "finale_url": "https://www.optios.net/demo",
+      "scores": {
+        "performance": 68,
+        "accessibility": 95,
+        "best_practices": 74,
+        "seo": 100
+      },
+      "performance_per_run": [
+        68,
+        68,
         70
       ],
       "metrics": {
-        "lcp_ms": 5044,
-        "fcp_ms": 1730,
-        "tbt_ms": 100,
-        "cls": 0,
-        "speed_index_ms": 1966
-      },
-      "seo_problemen": [],
-      "toegankelijkheid_problemen": [
-        {
-          "id": "color-contrast",
-          "titel": "Background and foreground colors do not have a sufficient contrast ratio."
-        },
-        {
-          "id": "heading-order",
-          "titel": "Heading elements are not in a sequentially-descending order"
-        }
-      ],
-      "best_practices_problemen": [
-        {
-          "id": "third-party-cookies",
-          "titel": "Uses third-party cookies"
-        },
-        {
-          "id": "errors-in-console",
-          "titel": "Browser errors were logged to the console"
-        },
-        {
-          "id": "inspector-issues",
-          "titel": "Issues were logged in the `Issues` panel in Chrome Devtools"
-        }
-      ],
-      "grootste_snelheidswinsten": [
-        {
-          "id": "largest-contentful-paint-element",
-          "titel": "Largest Contentful Paint element",
-          "besparing_ms": 3850,
-          "weergave": "5,040 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 890 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 890 ms"
-        },
-        {
-          "id": "unused-javascript",
-          "titel": "Reduce unused JavaScript",
-          "besparing_ms": 1250,
-          "weergave": "Est savings of 1,065 KiB"
-        },
-        {
-          "id": "cache-insight",
-          "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1150,
-          "weergave": "Est savings of 461 KiB"
-        }
-      ],
-      "mislukte_runs": 0
-    },
-    {
-      "pagina": "Demo",
-      "url": "https://www.optios.net/demo",
-      "apparaat": "mobiel",
-      "ok": true,
-      "lighthouse_versie": "12.8.2",
-      "finale_url": "https://www.optios.net/demo",
-      "scores": {
-        "performance": 36,
-        "accessibility": 95,
-        "best_practices": 75,
-        "seo": 100
-      },
-      "performance_per_run": [
-        36,
-        36,
-        36
-      ],
-      "metrics": {
-        "lcp_ms": 22826,
-        "fcp_ms": 5271,
-        "tbt_ms": 1059,
+        "lcp_ms": 5134,
+        "fcp_ms": 1404,
+        "tbt_ms": 105,
         "cls": 0.002,
-        "speed_index_ms": 7323
-      },
-      "seo_problemen": [],
-      "toegankelijkheid_problemen": [
-        {
-          "id": "color-contrast",
-          "titel": "Background and foreground colors do not have a sufficient contrast ratio."
-        },
-        {
-          "id": "heading-order",
-          "titel": "Heading elements are not in a sequentially-descending order"
-        }
-      ],
-      "best_practices_problemen": [
-        {
-          "id": "third-party-cookies",
-          "titel": "Uses third-party cookies"
-        },
-        {
-          "id": "errors-in-console",
-          "titel": "Browser errors were logged to the console"
-        },
-        {
-          "id": "inspector-issues",
-          "titel": "Issues were logged in the `Issues` panel in Chrome Devtools"
-        }
-      ],
-      "grootste_snelheidswinsten": [
-        {
-          "id": "largest-contentful-paint-element",
-          "titel": "Largest Contentful Paint element",
-          "besparing_ms": 20350,
-          "weergave": "22,830 ms"
-        },
-        {
-          "id": "unused-javascript",
-          "titel": "Reduce unused JavaScript",
-          "besparing_ms": 6000,
-          "weergave": "Est savings of 1,068 KiB"
-        },
-        {
-          "id": "cache-insight",
-          "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 3750,
-          "weergave": "Est savings of 484 KiB"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 3300,
-          "weergave": "Est savings of 1,640 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 3300,
-          "weergave": "Est savings of 1,640 ms"
-        }
-      ],
-      "mislukte_runs": 0
-    },
-    {
-      "pagina": "Demo",
-      "url": "https://www.optios.net/demo",
-      "apparaat": "desktop",
-      "ok": true,
-      "lighthouse_versie": "12.8.2",
-      "finale_url": "https://www.optios.net/demo",
-      "scores": {
-        "performance": 67,
-        "accessibility": 95,
-        "best_practices": 74,
-        "seo": 100
-      },
-      "performance_per_run": [
-        66,
-        67,
-        69
-      ],
-      "metrics": {
-        "lcp_ms": 5139,
-        "fcp_ms": 1743,
-        "tbt_ms": 33,
-        "cls": 0.002,
-        "speed_index_ms": 2058
+        "speed_index_ms": 2017
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -487,31 +487,31 @@
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
           "besparing_ms": 3950,
-          "weergave": "5,140 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1700,
-          "weergave": "Est savings of 850 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1700,
-          "weergave": "Est savings of 850 ms"
+          "weergave": "5,130 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 1350,
-          "weergave": "Est savings of 1,069 KiB"
+          "besparing_ms": 1450,
+          "weergave": "Est savings of 1,077 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1000,
-          "weergave": "Est savings of 484 KiB"
+          "besparing_ms": 850,
+          "weergave": "Est savings of 483 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -524,22 +524,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/gratis-testen",
       "scores": {
-        "performance": 31,
+        "performance": 30,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        31,
-        31,
-        32
+        29,
+        30,
+        31
       ],
       "metrics": {
-        "lcp_ms": 26274,
-        "fcp_ms": 6056,
-        "tbt_ms": 1501,
+        "lcp_ms": 27192,
+        "fcp_ms": 5080,
+        "tbt_ms": 2124,
         "cls": 0.006,
-        "speed_index_ms": 8287
+        "speed_index_ms": 8057
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -570,20 +570,20 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 23750,
-          "weergave": "26,270 ms"
+          "besparing_ms": 24700,
+          "weergave": "27,190 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 8150,
-          "weergave": "Est savings of 1,307 KiB"
+          "besparing_ms": 8750,
+          "weergave": "Est savings of 1,435 KiB"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
           "besparing_ms": 4600,
-          "weergave": "Est savings of 2,290 ms"
+          "weergave": "Est savings of 2,310 ms"
         },
         {
           "id": "cache-insight",
@@ -594,8 +594,8 @@
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 4200,
-          "weergave": "Est savings of 2,120 ms"
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,150 ms"
         }
       ],
       "mislukte_runs": 0
@@ -608,22 +608,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/gratis-testen",
       "scores": {
-        "performance": 65,
+        "performance": 68,
         "accessibility": 95,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        64,
-        65,
-        67
+        67,
+        68,
+        68
       ],
       "metrics": {
-        "lcp_ms": 5510,
-        "fcp_ms": 1818,
-        "tbt_ms": 55,
+        "lcp_ms": 5118,
+        "fcp_ms": 1436,
+        "tbt_ms": 64,
         "cls": 0,
-        "speed_index_ms": 2480
+        "speed_index_ms": 2217
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -654,32 +654,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 4300,
-          "weergave": "5,510 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 880 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1700,
-          "weergave": "Est savings of 870 ms"
+          "besparing_ms": 3900,
+          "weergave": "5,120 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 1550,
-          "weergave": "Est savings of 1,209 KiB"
+          "besparing_ms": 1350,
+          "weergave": "Est savings of 1,197 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1300,
-          "weergave": "Est savings of 462 KiB"
+          "besparing_ms": 1050,
+          "weergave": "Est savings of 461 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -692,22 +692,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/kapsalon-software",
       "scores": {
-        "performance": 35,
+        "performance": 34,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
+        33,
         34,
-        35,
-        36
+        34
       ],
       "metrics": {
-        "lcp_ms": 11520,
-        "fcp_ms": 5913,
-        "tbt_ms": 989,
+        "lcp_ms": 11533,
+        "fcp_ms": 5784,
+        "tbt_ms": 1441,
         "cls": 0,
-        "speed_index_ms": 8522
+        "speed_index_ms": 6204
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -738,31 +738,31 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 9000,
-          "weergave": "11,520 ms"
+          "besparing_ms": 9050,
+          "weergave": "11,530 ms"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
           "besparing_ms": 4600,
-          "weergave": "Est savings of 2,320 ms"
+          "weergave": "Est savings of 2,300 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 4450,
-          "weergave": "Est savings of 1,068 KiB"
+          "besparing_ms": 4350,
+          "weergave": "Est savings of 1,055 KiB"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
           "besparing_ms": 4300,
-          "weergave": "Est savings of 2,130 ms"
+          "weergave": "Est savings of 2,150 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 2050,
+          "besparing_ms": 2500,
           "weergave": "Est savings of 483 KiB"
         }
       ],
@@ -776,22 +776,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/kapsalon-software",
       "scores": {
-        "performance": 67,
+        "performance": 70,
         "accessibility": 95,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        66,
-        67,
-        71
+        69,
+        70,
+        70
       ],
       "metrics": {
-        "lcp_ms": 5178,
-        "fcp_ms": 1730,
-        "tbt_ms": 47,
+        "lcp_ms": 4680,
+        "fcp_ms": 1403,
+        "tbt_ms": 101,
         "cls": 0,
-        "speed_index_ms": 2026
+        "speed_index_ms": 1796
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -822,31 +822,31 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 4000,
-          "weergave": "5,180 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 910 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 910 ms"
+          "besparing_ms": 3500,
+          "weergave": "4,680 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 1550,
-          "weergave": "Est savings of 1,068 KiB"
+          "besparing_ms": 1400,
+          "weergave": "Est savings of 1,055 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 590 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 590 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1050,
+          "besparing_ms": 700,
           "weergave": "Est savings of 483 KiB"
         }
       ],
@@ -860,22 +860,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/online-reserveren",
       "scores": {
-        "performance": 36,
+        "performance": 34,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        35,
-        36,
-        37
+        33,
+        34,
+        34
       ],
       "metrics": {
-        "lcp_ms": 22401,
-        "fcp_ms": 6067,
-        "tbt_ms": 1076,
+        "lcp_ms": 21178,
+        "fcp_ms": 5564,
+        "tbt_ms": 1380,
         "cls": 0,
-        "speed_index_ms": 7115
+        "speed_index_ms": 6992
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -906,32 +906,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 19900,
-          "weergave": "22,400 ms"
+          "besparing_ms": 18700,
+          "weergave": "21,180 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 7300,
-          "weergave": "Est savings of 1,145 KiB"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 4700,
-          "weergave": "Est savings of 2,370 ms"
+          "besparing_ms": 6600,
+          "weergave": "Est savings of 1,057 KiB"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 4400,
+          "besparing_ms": 4350,
           "weergave": "Est savings of 461 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,170 ms"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 4400,
-          "weergave": "Est savings of 2,200 ms"
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,170 ms"
         }
       ],
       "mislukte_runs": 0
@@ -950,16 +950,16 @@
         "seo": 100
       },
       "performance_per_run": [
-        67,
         70,
-        71
+        70,
+        70
       ],
       "metrics": {
-        "lcp_ms": 4948,
-        "fcp_ms": 1314,
-        "tbt_ms": 17,
+        "lcp_ms": 4637,
+        "fcp_ms": 1367,
+        "tbt_ms": 55,
         "cls": 0,
-        "speed_index_ms": 2029
+        "speed_index_ms": 1990
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -990,32 +990,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 3750,
-          "weergave": "4,950 ms"
-        },
-        {
-          "id": "unused-javascript",
-          "titel": "Reduce unused JavaScript",
-          "besparing_ms": 1150,
-          "weergave": "Est savings of 1,147 KiB"
-        },
-        {
-          "id": "cache-insight",
-          "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 750,
-          "weergave": "Est savings of 461 KiB"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 600,
-          "weergave": "Est savings of 280 ms"
+          "besparing_ms": 3450,
+          "weergave": "4,640 ms"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
-          "besparing_ms": 500,
-          "weergave": "Est savings of 230 ms"
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
+        },
+        {
+          "id": "unused-javascript",
+          "titel": "Reduce unused JavaScript",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 1,057 KiB"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1100,
+          "weergave": "Est savings of 560 ms"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 900,
+          "weergave": "Est savings of 461 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -1028,22 +1028,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/kassasysteem",
       "scores": {
-        "performance": 38,
+        "performance": 34,
         "accessibility": 95,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        37,
-        38,
-        39
+        33,
+        34,
+        34
       ],
       "metrics": {
-        "lcp_ms": 10812,
-        "fcp_ms": 5281,
-        "tbt_ms": 978,
+        "lcp_ms": 11842,
+        "fcp_ms": 5943,
+        "tbt_ms": 1508,
         "cls": 0,
-        "speed_index_ms": 6379
+        "speed_index_ms": 5947
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -1074,32 +1074,32 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 8300,
-          "weergave": "10,810 ms"
+          "besparing_ms": 9350,
+          "weergave": "11,840 ms"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
-          "besparing_ms": 3300,
-          "weergave": "Est savings of 1,630 ms"
-        },
-        {
-          "id": "unused-javascript",
-          "titel": "Reduce unused JavaScript",
-          "besparing_ms": 3250,
-          "weergave": "Est savings of 1,053 KiB"
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 2,320 ms"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 2900,
-          "weergave": "Est savings of 1,450 ms"
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 2,320 ms"
         },
         {
-          "id": "unused-css-rules",
-          "titel": "Reduce unused CSS",
-          "besparing_ms": 1450,
-          "weergave": "Est savings of 145 KiB"
+          "id": "unused-javascript",
+          "titel": "Reduce unused JavaScript",
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 1,055 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "titel": "Use efficient cache lifetimes",
+          "besparing_ms": 2350,
+          "weergave": "Est savings of 461 KiB"
         }
       ],
       "mislukte_runs": 0
@@ -1112,22 +1112,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/kassasysteem",
       "scores": {
-        "performance": 71,
+        "performance": 70,
         "accessibility": 95,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        67,
-        71,
-        75
+        70,
+        70,
+        70
       ],
       "metrics": {
-        "lcp_ms": 4943,
-        "fcp_ms": 1263,
-        "tbt_ms": 63,
+        "lcp_ms": 4945,
+        "fcp_ms": 1382,
+        "tbt_ms": 92,
         "cls": 0,
-        "speed_index_ms": 1846
+        "speed_index_ms": 1908
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -1164,26 +1164,26 @@
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 910,
-          "weergave": "Est savings of 1,053 KiB"
+          "besparing_ms": 1500,
+          "weergave": "Est savings of 1,055 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1300,
+          "weergave": "Est savings of 630 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 610 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
           "besparing_ms": 700,
           "weergave": "Est savings of 461 KiB"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 600,
-          "weergave": "Est savings of 280 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 500,
-          "weergave": "Est savings of 270 ms"
         }
       ],
       "mislukte_runs": 0
@@ -1196,22 +1196,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/blog",
       "scores": {
-        "performance": 38,
+        "performance": 34,
         "accessibility": 92,
         "best_practices": 75,
         "seo": 100
       },
       "performance_per_run": [
-        35,
-        38,
-        39
+        32,
+        34,
+        35
       ],
       "metrics": {
-        "lcp_ms": 37820,
-        "fcp_ms": 7437,
-        "tbt_ms": 799,
+        "lcp_ms": 23541,
+        "fcp_ms": 5883,
+        "tbt_ms": 1215,
         "cls": 0,
-        "speed_index_ms": 7900
+        "speed_index_ms": 7189
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -1246,31 +1246,31 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 35300,
-          "weergave": "37,820 ms"
+          "besparing_ms": 21050,
+          "weergave": "23,540 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
-          "besparing_ms": 7150,
-          "weergave": "Est savings of 1,144 KiB"
+          "besparing_ms": 6250,
+          "weergave": "Est savings of 1,054 KiB"
         },
         {
           "id": "render-blocking-insight",
           "titel": "Render blocking requests",
-          "besparing_ms": 6600,
-          "weergave": "Est savings of 3,310 ms"
+          "besparing_ms": 4600,
+          "weergave": "Est savings of 2,280 ms"
         },
         {
           "id": "render-blocking-resources",
           "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 6600,
-          "weergave": "Est savings of 3,280 ms"
+          "besparing_ms": 4300,
+          "weergave": "Est savings of 2,130 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 4350,
+          "besparing_ms": 3500,
           "weergave": "Est savings of 461 KiB"
         }
       ],
@@ -1284,22 +1284,22 @@
       "lighthouse_versie": "12.8.2",
       "finale_url": "https://www.optios.net/blog",
       "scores": {
-        "performance": 64,
+        "performance": 67,
         "accessibility": 92,
         "best_practices": 74,
         "seo": 100
       },
       "performance_per_run": [
-        62,
-        64,
-        64
+        66,
+        67,
+        68
       ],
       "metrics": {
-        "lcp_ms": 7245,
-        "fcp_ms": 1752,
-        "tbt_ms": 101,
+        "lcp_ms": 4922,
+        "fcp_ms": 1372,
+        "tbt_ms": 71,
         "cls": 0.07,
-        "speed_index_ms": 2025
+        "speed_index_ms": 2296
       },
       "seo_problemen": [],
       "toegankelijkheid_problemen": [
@@ -1334,31 +1334,31 @@
         {
           "id": "largest-contentful-paint-element",
           "titel": "Largest Contentful Paint element",
-          "besparing_ms": 6050,
-          "weergave": "7,250 ms"
-        },
-        {
-          "id": "render-blocking-insight",
-          "titel": "Render blocking requests",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 880 ms"
-        },
-        {
-          "id": "render-blocking-resources",
-          "titel": "Eliminate render-blocking resources",
-          "besparing_ms": 1800,
-          "weergave": "Est savings of 880 ms"
+          "besparing_ms": 3700,
+          "weergave": "4,920 ms"
         },
         {
           "id": "unused-javascript",
           "titel": "Reduce unused JavaScript",
           "besparing_ms": 1450,
-          "weergave": "Est savings of 1,145 KiB"
+          "weergave": "Est savings of 1,032 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "titel": "Render blocking requests",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 600 ms"
+        },
+        {
+          "id": "render-blocking-resources",
+          "titel": "Eliminate render-blocking resources",
+          "besparing_ms": 1200,
+          "weergave": "Est savings of 600 ms"
         },
         {
           "id": "cache-insight",
           "titel": "Use efficient cache lifetimes",
-          "besparing_ms": 1150,
+          "besparing_ms": 850,
           "weergave": "Est savings of 461 KiB"
         }
       ],
