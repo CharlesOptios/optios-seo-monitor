@@ -1,10 +1,10 @@
 # Optios SEO-monitor
 
-Elke zondagavond meet deze repository automatisch de belangrijkste pagina's van [optios.net](https://www.optios.net) met Google Lighthouse (dezelfde motor als pagespeed.web.dev). Er is geen API-sleutel en geen Google Cloud voor nodig.
+Elke zondagmiddag meet deze repository automatisch de belangrijkste pagina's van [optios.net](https://www.optios.net) met Google Lighthouse (dezelfde motor als pagespeed.web.dev). Er is geen API-sleutel en geen Google Cloud voor nodig.
 
 ## Hoe het werkt
 
-1. **Zondag 20:00 (Brussel):** GitHub Actions draait `scripts/run-lighthouse.mjs`.
+1. **Zondag 12:00 (Brussel):** GitHub Actions draait `scripts/run-lighthouse.mjs`.
 2. Elke pagina uit `config/pages.json` wordt gemeten op **mobiel** en **desktop**, telkens 3 keer. De mediaan wordt bewaard, omdat Lighthouse-scores van nature wat schommelen.
 3. De resultaten komen in de map `data/`:
    - `data/history.csv`: één rij per pagina per apparaat per week. Deze wordt ingelezen in Google Sheets en Looker Studio.

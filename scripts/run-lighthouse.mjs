@@ -162,7 +162,17 @@ async function measure(page, device) {
 // ---------- hoofdprogramma ----------
 
 const config = JSON.parse(fs.readFileSync(PAGES_FILE, 'utf8'));
-const datum = brusselsDate();
+// Een geplande run hoort bij de zondag waarop hij gepland was. GitHub start geplande runs
+// soms uren te laat (bv. pas maandagnacht); dan telt de meting nog voor die zondag.
+function meetdatum() {
+  const vandaag = brusselsDate();
+  if (process.env.GITHUB_EVENT_NAME !== 'schedule') return vandaag;
+  const d = new Date(vandaag + 'T12:00:00Z');
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay()); // terug naar de laatste zondag
+  return d.toISOString().slice(0, 10);
+}
+
+const datum = meetdatum();
 const week = isoWeek(datum);
 console.log(`SEO-meting ${datum} (${week}) — ${config.pages.length} pagina's × ${DEVICES.length} apparaten × ${RUNS} runs`);
 

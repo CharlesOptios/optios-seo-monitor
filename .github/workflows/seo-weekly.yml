@@ -2,8 +2,9 @@ name: Wekelijkse SEO-meting
 
 on:
   schedule:
-    # Elke zondag om 19:00 UTC = 20:00 Brussel (winteruur) / 21:00 (zomeruur)
-    - cron: '0 19 * * 0'
+    # Elke zondag om 11:00 UTC = 12:00 Brussel (winteruur) / 13:00 (zomeruur).
+    # GitHub start geplande runs soms uren later; het script zet de meting dan toch op de zondag.
+    - cron: '0 11 * * 0'
   # Handmatig starten via het tabblad Actions > "Run workflow"
   workflow_dispatch:
   # Ook meten wanneer de paginalijst of het script verandert
@@ -51,6 +52,6 @@ jobs:
             echo "Geen nieuwe data."
             exit 0
           fi
-          git commit -m "SEO-meting $(TZ=Europe/Brussels date +%Y-%m-%d)"
+          git commit -m "SEO-meting $(jq -r .datum data/latest.json)"
           git pull --rebase origin main
           git push
