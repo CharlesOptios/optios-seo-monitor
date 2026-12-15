@@ -2,8 +2,9 @@ name: Wekelijkse SEO-meting
 
 on:
   schedule:
-    # Elke zondag om 11:00 UTC = 12:00 Brussel (winteruur) / 13:00 (zomeruur).
-    # GitHub start geplande runs soms uren later; het script zet de meting dan toch op de zondag.
+    # Reserve. De wekelijkse analyse (Claude, zondag 14:00 Brussel) start de meting zelf
+    # via workflow_dispatch, omdat GitHub geplande runs vaak pas maandagnacht start.
+    # Deze geplande run meet alleen als er voor die zondag nog geen meting is.
     - cron: '0 11 * * 0'
   # Handmatig starten via het tabblad Actions > "Run workflow"
   workflow_dispatch:
@@ -30,20 +31,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Al gemeten voor deze zondag?
+        id: check
+        run: |
+          zondag=$(date -u -d "-$(date -u +%w) days" +%F)
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ -f "data/runs/${zondag}.json" ]; then
+            echo "Meting voor ${zondag} bestaat al; deze geplande run slaat over."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != 'true'
         with:
           node-version: 22
           cache: npm
 
       - name: Installeer Lighthouse
+        if: steps.check.outputs.skip != 'true'
         run: npm ci
 
       - name: Meet de pagina's
+        if: steps.check.outputs.skip != 'true'
         run: node scripts/run-lighthouse.mjs
         env:
           CHROME_PATH: /usr/bin/google-chrome
 
       - name: Bewaar de resultaten
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

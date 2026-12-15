@@ -4,7 +4,7 @@ Elke zondagmiddag meet deze repository automatisch de belangrijkste pagina's van
 
 ## Hoe het werkt
 
-1. **Zondag 12:00 (Brussel):** GitHub Actions draait `scripts/run-lighthouse.mjs`.
+1. **Zondag 14:00 (Brussel):** de wekelijkse analyse (een geplande taak in Claude) start deze workflow via "Run workflow" en wacht tot de meting klaar is (ongeveer 15 minuten). GitHub Actions draait dan `scripts/run-lighthouse.mjs`. De geplande run van zondag 12:00 blijft als reserve: GitHub start die vaak pas maandagnacht, en hij meet alleen als er voor die zondag nog geen meting is.
 2. Elke pagina uit `config/pages.json` wordt gemeten op **mobiel** en **desktop**, telkens 3 keer. De mediaan wordt bewaard, omdat Lighthouse-scores van nature wat schommelen.
 3. De resultaten komen in de map `data/`:
    - `data/history.csv`: één rij per pagina per apparaat per week. Deze wordt ingelezen in Google Sheets en Looker Studio.
